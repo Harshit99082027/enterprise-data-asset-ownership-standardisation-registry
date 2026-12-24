@@ -1,0 +1,321 @@
+id,domain,criticality,owner,standard_definition,sensitivity_classified,downstream
+1,Transactions,Medium,True,True,True,35
+2,Card Member,Critical,True,True,True,36
+3,Merchant,Critical,True,True,True,1
+4,Credit Risk,Medium,True,True,True,22
+5,Merchant,Critical,True,True,True,3
+6,Merchant,Medium,True,False,True,40
+7,Credit Risk,Low,True,True,True,19
+8,Marketing,Low,False,False,True,24
+9,Transactions,Critical,True,True,True,39
+10,Merchant,Medium,True,True,True,36
+11,Card Member,Critical,True,True,True,21
+12,Payments,High,True,False,True,14
+13,Merchant,Medium,True,False,True,9
+14,Collections,Critical,True,True,True,24
+15,Card Member,Critical,True,True,True,8
+16,Collections,Critical,True,True,True,25
+17,Card Member,High,True,True,True,8
+18,Transactions,Medium,True,True,True,19
+19,Merchant,High,True,False,True,33
+20,Credit Risk,Medium,True,True,True,10
+21,Card Member,High,True,False,True,39
+22,Merchant,High,True,False,True,16
+23,Marketing,Critical,True,True,True,5
+24,Fraud Risk,Low,True,True,True,17
+25,Credit Risk,High,True,False,True,20
+26,Marketing,High,True,True,True,8
+27,Credit Risk,Critical,True,True,True,1
+28,Payments,Critical,True,True,True,5
+29,Marketing,High,True,True,True,16
+30,Collections,Medium,False,True,True,23
+31,Transactions,High,True,False,True,4
+32,Credit Risk,High,True,False,True,35
+33,Transactions,High,True,True,True,29
+34,Card Member,Medium,False,True,True,6
+35,Credit Risk,Low,False,True,True,26
+36,Marketing,Low,True,True,True,19
+37,Marketing,High,True,False,True,10
+38,Card Member,Critical,True,True,True,21
+39,Fraud Risk,Critical,True,True,True,4
+40,Credit Risk,Low,True,True,True,26
+41,Transactions,Critical,True,True,True,27
+42,Payments,Medium,True,True,True,16
+43,Transactions,High,True,False,True,1
+44,Credit Risk,High,True,False,True,33
+45,Payments,High,True,False,True,19
+46,Card Member,Critical,True,True,True,36
+47,Transactions,High,True,False,True,7
+48,Payments,Medium,True,True,True,14
+49,Card Member,Medium,False,True,True,6
+50,Fraud Risk,Medium,False,True,True,17
+51,Transactions,Critical,True,True,True,5
+52,Payments,Low,False,True,True,38
+53,Card Member,High,True,True,True,23
+54,Collections,Critical,True,True,True,40
+55,Fraud Risk,Medium,False,True,True,27
+56,Credit Risk,Critical,True,True,True,18
+57,Marketing,Critical,True,True,True,15
+58,Credit Risk,Critical,True,True,True,15
+59,Merchant,Critical,True,True,True,23
+60,Card Member,Medium,True,False,True,8
+61,Card Member,Low,True,False,False,7
+62,Transactions,High,True,False,True,25
+63,Credit Risk,Low,True,True,True,24
+64,Transactions,High,True,False,True,20
+65,Fraud Risk,High,True,True,True,13
+66,Merchant,High,True,False,True,26
+67,Payments,High,True,True,True,30
+68,Fraud Risk,High,True,True,True,6
+69,Credit Risk,High,True,False,True,20
+70,Marketing,Critical,True,True,True,40
+71,Credit Risk,Medium,True,True,True,25
+72,Transactions,High,True,False,True,28
+73,Credit Risk,Critical,True,True,True,8
+74,Payments,High,True,False,True,29
+75,Marketing,Medium,False,True,False,11
+76,Merchant,Medium,True,True,True,34
+77,Credit Risk,High,True,True,True,18
+78,Collections,High,True,True,True,10
+79,Collections,Medium,True,True,True,4
+80,Card Member,Critical,True,True,True,37
+81,Collections,High,True,True,True,35
+82,Credit Risk,Medium,True,False,True,18
+83,Collections,High,True,True,True,11
+84,Collections,Medium,False,False,True,38
+85,Marketing,High,True,False,True,12
+86,Collections,Critical,True,True,True,18
+87,Card Member,Medium,False,True,True,35
+88,Card Member,Critical,True,True,True,2
+89,Fraud Risk,Low,True,True,True,31
+90,Payments,Medium,True,True,True,11
+91,Fraud Risk,Medium,False,False,False,20
+92,Collections,Critical,True,True,True,26
+93,Credit Risk,Low,True,False,False,7
+94,Card Member,Medium,True,False,False,23
+95,Card Member,High,True,True,True,27
+96,Marketing,Medium,True,False,True,10
+97,Marketing,High,True,False,True,30
+98,Transactions,High,True,True,True,18
+99,Collections,Low,True,True,True,22
+100,Merchant,Critical,True,True,True,22
+101,Credit Risk,High,True,False,True,6
+102,Marketing,Critical,True,True,True,32
+103,Credit Risk,High,True,True,True,20
+104,Payments,Medium,True,True,True,23
+105,Credit Risk,Medium,True,True,True,21
+106,Credit Risk,Critical,True,True,True,31
+107,Transactions,High,True,False,True,13
+108,Fraud Risk,High,True,True,True,18
+109,Marketing,Critical,True,True,True,7
+110,Fraud Risk,Low,True,True,True,4
+111,Marketing,High,True,True,True,5
+112,Merchant,High,True,True,True,6
+113,Credit Risk,Low,True,False,True,34
+114,Collections,High,True,True,True,20
+115,Credit Risk,High,True,False,True,14
+116,Fraud Risk,High,True,True,True,1
+117,Merchant,High,True,True,True,19
+118,Credit Risk,Medium,True,False,False,28
+119,Fraud Risk,Critical,True,True,True,5
+120,Merchant,Critical,True,True,True,29
+121,Marketing,Critical,True,True,True,29
+122,Merchant,Critical,True,True,True,2
+123,Card Member,Critical,True,True,True,18
+124,Marketing,High,True,True,True,18
+125,Transactions,Critical,True,True,True,31
+126,Payments,High,True,False,True,27
+127,Card Member,Medium,True,False,False,30
+128,Card Member,Critical,True,True,True,35
+129,Marketing,High,True,True,True,29
+130,Marketing,Medium,True,True,False,32
+131,Fraud Risk,Critical,True,True,True,20
+132,Transactions,High,True,True,True,30
+133,Merchant,Low,True,True,False,33
+134,Marketing,Medium,True,True,True,36
+135,Fraud Risk,Critical,True,True,True,5
+136,Merchant,High,True,True,True,1
+137,Marketing,High,True,False,True,10
+138,Collections,High,True,True,True,30
+139,Collections,Low,False,False,True,15
+140,Collections,Low,True,True,True,25
+141,Card Member,Low,False,False,True,9
+142,Marketing,High,True,False,True,7
+143,Fraud Risk,High,True,False,True,5
+144,Transactions,High,True,True,True,22
+145,Marketing,Low,False,True,True,35
+146,Credit Risk,Critical,True,True,True,6
+147,Marketing,High,True,False,True,11
+148,Merchant,Medium,False,True,False,23
+149,Fraud Risk,High,True,True,True,11
+150,Marketing,Critical,True,True,True,38
+151,Card Member,Critical,True,True,True,30
+152,Payments,Low,True,True,True,38
+153,Merchant,High,True,False,True,13
+154,Payments,Low,False,True,True,37
+155,Collections,High,True,True,True,18
+156,Marketing,Critical,True,True,True,19
+157,Credit Risk,Medium,True,False,True,40
+158,Fraud Risk,High,True,False,True,7
+159,Payments,Low,True,True,True,9
+160,Fraud Risk,Critical,True,True,True,35
+161,Fraud Risk,Low,True,True,True,17
+162,Payments,Low,False,False,True,8
+163,Collections,High,True,False,True,36
+164,Marketing,High,True,True,True,24
+165,Payments,Medium,True,False,False,7
+166,Payments,Medium,True,False,False,40
+167,Merchant,Critical,True,True,True,27
+168,Transactions,Critical,True,True,True,7
+169,Collections,Critical,True,True,True,38
+170,Marketing,Medium,True,True,True,40
+171,Marketing,High,True,True,True,29
+172,Payments,Low,False,True,True,4
+173,Marketing,High,True,True,True,6
+174,Payments,Medium,True,False,True,16
+175,Credit Risk,Low,False,True,False,38
+176,Card Member,Critical,True,True,True,18
+177,Fraud Risk,Low,True,True,True,8
+178,Credit Risk,Medium,True,True,False,38
+179,Transactions,High,True,True,True,5
+180,Credit Risk,High,True,True,True,40
+181,Marketing,Critical,True,True,True,2
+182,Marketing,Critical,True,True,True,29
+183,Merchant,Critical,True,True,True,40
+184,Merchant,Medium,True,True,False,30
+185,Credit Risk,High,True,False,True,28
+186,Collections,High,True,True,True,7
+187,Marketing,High,True,True,True,5
+188,Payments,Critical,True,True,True,9
+189,Transactions,High,True,True,True,27
+190,Card Member,High,True,False,True,19
+191,Marketing,Medium,True,True,True,15
+192,Merchant,Medium,True,True,True,37
+193,Card Member,Critical,True,True,True,39
+194,Merchant,Low,False,True,True,22
+195,Transactions,High,True,True,True,10
+196,Collections,Medium,False,True,True,27
+197,Transactions,High,True,True,True,4
+198,Marketing,Critical,True,True,True,28
+199,Transactions,High,True,True,True,23
+200,Merchant,High,True,False,True,3
+201,Credit Risk,Critical,True,True,True,9
+202,Collections,Medium,True,True,True,12
+203,Payments,Critical,True,True,True,5
+204,Transactions,High,True,True,True,21
+205,Transactions,High,True,False,True,26
+206,Payments,Critical,True,True,True,6
+207,Transactions,High,True,True,True,26
+208,Transactions,Low,False,True,False,33
+209,Payments,Medium,True,True,False,10
+210,Transactions,Critical,True,True,True,12
+211,Marketing,Low,True,True,True,37
+212,Payments,Medium,False,True,False,10
+213,Card Member,High,True,False,True,23
+214,Merchant,High,True,True,True,5
+215,Collections,Medium,False,True,True,30
+216,Credit Risk,High,True,False,True,21
+217,Payments,Medium,True,False,True,6
+218,Marketing,High,True,True,True,34
+219,Collections,High,True,True,True,22
+220,Payments,Medium,True,False,True,7
+221,Fraud Risk,High,True,True,True,22
+222,Collections,Critical,True,True,True,9
+223,Payments,High,True,True,True,9
+224,Transactions,Medium,False,False,True,28
+225,Payments,High,True,True,True,32
+226,Transactions,Critical,True,True,True,33
+227,Payments,Medium,False,False,True,40
+228,Fraud Risk,Critical,True,True,True,29
+229,Merchant,Critical,True,True,True,29
+230,Credit Risk,Critical,True,True,True,24
+231,Collections,Medium,True,True,False,33
+232,Fraud Risk,High,True,False,True,17
+233,Transactions,Critical,True,True,True,19
+234,Collections,Critical,True,True,True,6
+235,Card Member,Low,True,True,True,27
+236,Payments,Critical,True,True,True,15
+237,Fraud Risk,Critical,True,True,True,9
+238,Marketing,Critical,True,True,True,29
+239,Fraud Risk,Medium,False,True,True,36
+240,Credit Risk,Low,True,True,False,20
+241,Transactions,Critical,True,True,True,8
+242,Credit Risk,Medium,True,True,True,10
+243,Fraud Risk,High,True,True,True,6
+244,Card Member,High,True,False,True,25
+245,Card Member,Low,True,True,True,23
+246,Payments,Medium,True,False,True,9
+247,Marketing,Critical,True,True,True,31
+248,Marketing,Medium,False,True,False,3
+249,Merchant,High,True,True,True,33
+250,Credit Risk,High,True,True,True,19
+251,Transactions,High,True,False,True,24
+252,Payments,High,True,True,True,12
+253,Transactions,High,True,False,True,28
+254,Payments,Critical,True,True,True,7
+255,Collections,Critical,True,True,True,11
+256,Payments,Medium,True,True,False,40
+257,Transactions,Low,True,False,False,26
+258,Fraud Risk,High,True,False,True,39
+259,Payments,Medium,True,True,True,24
+260,Payments,High,True,False,True,24
+261,Payments,High,True,True,True,18
+262,Collections,Critical,True,True,True,36
+263,Merchant,Critical,True,True,True,32
+264,Marketing,Critical,True,True,True,6
+265,Transactions,Medium,False,False,True,36
+266,Fraud Risk,High,True,False,True,24
+267,Marketing,High,True,True,True,2
+268,Fraud Risk,High,True,True,True,40
+269,Marketing,Low,True,True,False,34
+270,Payments,High,True,True,True,5
+271,Fraud Risk,High,True,True,True,9
+272,Fraud Risk,High,True,True,True,20
+273,Merchant,Critical,True,True,True,6
+274,Merchant,High,True,True,True,40
+275,Fraud Risk,High,True,True,True,11
+276,Card Member,Medium,False,False,False,2
+277,Credit Risk,Critical,True,True,True,37
+278,Merchant,High,True,True,True,20
+279,Transactions,High,True,False,True,4
+280,Fraud Risk,Critical,True,True,True,21
+281,Collections,Low,True,False,True,9
+282,Transactions,Medium,True,True,True,18
+283,Collections,High,True,True,True,16
+284,Payments,Low,False,False,False,13
+285,Merchant,Medium,True,True,True,32
+286,Credit Risk,Critical,True,True,True,38
+287,Marketing,High,True,True,True,19
+288,Payments,High,True,True,True,26
+289,Merchant,High,True,True,True,5
+290,Transactions,High,True,True,True,9
+291,Payments,Low,True,False,True,10
+292,Fraud Risk,Critical,True,True,True,22
+293,Fraud Risk,Medium,True,True,False,21
+294,Merchant,Low,True,True,True,38
+295,Merchant,High,True,True,True,31
+296,Merchant,Medium,True,False,False,2
+297,Credit Risk,High,True,False,True,4
+298,Collections,High,True,False,True,10
+299,Credit Risk,Medium,True,True,True,2
+300,Marketing,High,True,True,True,4
+301,Marketing,Medium,True,True,False,34
+302,Payments,High,True,True,True,17
+303,Credit Risk,Medium,True,True,True,20
+304,Marketing,Medium,False,False,True,23
+305,Collections,High,True,False,True,26
+306,Merchant,Medium,False,False,True,6
+307,Credit Risk,High,True,True,True,35
+308,Credit Risk,High,True,True,True,16
+309,Transactions,Critical,True,True,True,27
+310,Fraud Risk,High,True,False,True,27
+311,Merchant,Medium,False,True,True,21
+312,Credit Risk,High,True,False,True,35
+313,Collections,Medium,False,True,False,12
+314,Fraud Risk,Low,True,False,False,19
+315,Payments,Low,True,True,True,19
+316,Fraud Risk,High,True,True,True,33
+317,Marketing,High,True,True,True,17
+318,Credit Risk,Medium,True,True,True,12
+319,Payments,Medium,True,True,True,6
+320,Credit Risk,High,True,False,True,1
